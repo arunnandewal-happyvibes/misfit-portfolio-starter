@@ -1,0 +1,43 @@
+Misfit Attribution License 1.0
+
+This is the MIT License with two added conditions: a visible credit
+(condition 2) and no use of the MISFIT brand (condition 3).
+
+Copyright (c) 2026 MISFIT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. Every website or app made with the Software, or with a substantial portion
+   of it, shall show this credit on each public page:
+
+       Built with Misfit Portfolio Starter
+
+   The words "Misfit Portfolio Starter" shall link to
+   https://github.com/arunnandewal-happyvibes/misfit-portfolio-starter
+
+   The credit shall be visible and readable to ordinary visitors. It may be
+   restyled to match the design. It may not be removed, hidden or made
+   unreadable. This condition also applies to modified versions, and to copies
+   passed on to others.
+
+3. This license does not cover the MISFIT name, logo or brand design, except
+   for the credit in condition 2. Those are reserved for MISFIT.
+
+Permission under this license ends if these conditions are not met. It returns
+once they are met again.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
